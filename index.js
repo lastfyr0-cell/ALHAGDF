@@ -17,7 +17,7 @@ const client = new Client({
 const TOKEN = process.env.TOKEN;
 
 // حط ايدي الروم الصوتي هنا
-const VOICE_CHANNEL_ID = 'PUT_CHANNEL_ID';
+const VOICE_CHANNEL_ID = '1346258749094101119';
 
 function joinChannel(channel) {
 
